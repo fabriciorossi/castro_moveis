@@ -1,0 +1,7 @@
+[
+{"id": "sofas", "nome": "Sofás", "capa": "sofa-ravena-em-linho", "filtros": {"ret": "Retráteis", "canto": "Canto, chaise e ilha", "cama": "4 em 1 e sofá-cama", "fixo": "Fixos e conjuntos", "ext": "Área externa"}},
+{"id": "mesas", "nome": "Mesas e Cadeiras", "capa": "mesa-vincenzo", "filtros": {"mesa": "Mesas de jantar", "cad": "Cadeiras", "red": "Redondas e ovais", "extv": "Extensivas", "ext": "Área externa"}},
+{"id": "poltronas", "nome": "Poltronas", "capa": "poltrona-lia", "filtros": {"recl": "Reclináveis com massageador", "est": "Estofadas", "mad": "Com madeira aparente", "ext": "Área externa"}},
+{"id": "racks", "nome": "Racks e Homes", "capa": "home-rossetti", "filtros": {"home": "Homes e painéis", "rack": "Racks"}},
+{"id": "decor", "nome": "Decorações e Complementos", "capa": "buffet-ravena", "filtros": {"buf": "Buffets e balcões", "apa": "Aparadores", "cen": "Mesas de centro e laterais", "bar": "Cristaleiras e bares", "puf": "Puffs e bancos", "dec": "Espelhos e decoração", "ext": "Área externa"}}
+]

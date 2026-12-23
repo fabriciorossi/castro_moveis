@@ -1,0 +1,8 @@
+[
+{"id": "ipiranga", "nome": "Ipiranga", "endereco": "Rua Taquarichim, 249", "cidade": "São Paulo/SP", "whatsapp": "11945089550"},
+{"id": "saude", "nome": "Saúde", "endereco": "Rua Carneiro da Cunha, 59", "cidade": "São Paulo/SP", "whatsapp": "11993116303"},
+{"id": "ricardo-jafet", "nome": "Ricardo Jafet", "endereco": "Av. Dr. Ricardo Jafet, 1501 — Extra", "cidade": "São Paulo/SP", "whatsapp": "11917120078"},
+{"id": "sao-bernardo-do-campo", "nome": "São Bernardo do Campo", "endereco": "Rua Jurubatuba, 509 – B", "cidade": "São Bernardo do Campo/SP", "whatsapp": "11993350059"},
+{"id": "santos", "nome": "Santos", "endereco": "Rua Bento de Abreu, 57", "cidade": "Santos/SP", "whatsapp": "13991740204"},
+{"id": "praia-grande", "nome": "Praia Grande", "endereco": "Av. Presidente Kennedy, 4934", "cidade": "Praia Grande/SP", "whatsapp": "13991008893"}
+]
